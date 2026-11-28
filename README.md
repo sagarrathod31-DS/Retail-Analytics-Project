@@ -63,7 +63,13 @@ Retail-Analytics-Project/
 
 ## 🖼️ Dashboard Preview
 
-![Retail Analytics Dashboard](Screenshots/Dashboard.png)
+### Dashboard 1 – Retail Sales Analysis
+
+![Retail Sales Dashboard](Retail_Analytics_Project%201/Screenshots/Dashboard.png)
+
+### Dashboard 2 – Retail Analytics Insights
+
+![Retail Analytics Dashboard](Retail_Analytics_Project%201/Screenshots/Dashboard%20%282%29.png)
 
 ## 🚀 How to Use This Project
 
